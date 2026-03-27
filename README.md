@@ -5,6 +5,7 @@
 ![License](https://img.shields.io/badge/license-MIT-orange.svg)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)
 ![Data](https://img.shields.io/badge/data-100%25%20local-red.svg)
+[![Sponsor](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/AmithKumar1)
 
 > **Every time someone uses your Aadhaar or PAN — your phone gets a WhatsApp message.**
 
@@ -347,6 +348,30 @@ This tool is for **educational and personal use only**. It automates access to *
 - ⚠️ **Comply with UIDAI terms of service and the Aadhaar Act 2016**
 
 The authors are not responsible for any misuse or legal consequences.
+
+---
+
+## 💖 Support This Project
+
+If you find AadhaarGuard useful, please consider sponsoring! Your support helps me:
+
+- ✅ Maintain and improve AadhaarGuard
+- ✅ Build new features (Android app, browser extension)
+- ✅ Provide free support to the community
+- ✅ Keep this project 100% free and open-source
+
+[![Sponsor AmithKumar1](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/AmithKumar1)
+
+### Sponsorship Tiers
+
+| Tier | Price | Benefits |
+|------|-------|----------|
+| 🥉 **Supporter** | $5/month (₹415) | Name in README, Thank you tweet |
+| 🥈 **Backer** | $10/month (₹830) | Priority support, Early feature access |
+| 🥇 **Champion** | $25/month (₹2,075) | Feature priority, Monthly update call |
+| 💎 **Enterprise** | $100/month (₹8,300) | White-label consultation, 1:1 sessions |
+
+**👉 Become a Sponsor:** https://github.com/sponsors/AmithKumar1
 
 ---
 
